@@ -58,7 +58,7 @@
   ],
   "drift": {
     "status": "outdated",
-    "last_checked": "2026-12-25T10:43:50Z",
-    "upstream_latest_commit": "27190e142ff46b7795382ebdb54bff916d751726"
+    "last_checked": "2026-12-26T10:12:57Z",
+    "upstream_latest_commit": "aeb33c4a7f9761f1428760579209344cbb7cb997"
   }
 }
